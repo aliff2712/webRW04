@@ -36,7 +36,7 @@
                         <p class="card-text flex-grow-1">{{ Str::limit($activity->description, 100) }}</p>
                         <div class="d-flex justify-content-between align-items-center mt-3">
                             <span class="badge bg-danger">
-                                Pengeluaran: Rp {{ number_format($activity->total_expense?? 0, 0, ',', '.') }}
+                                Pengeluaran: Rp {{ number_format($activity->expenses->first()->amount ?? 0, 0, ',', '.') }}
                             </span>
                             <a href="{{ route('public.activity-detail', $activity->id) }}" class="btn btn-sm btn-primary">Lihat Detail</a>
                         </div>

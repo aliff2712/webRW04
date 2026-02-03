@@ -78,7 +78,7 @@
 
                     <div class="d-flex gap-2">
                         <button type="submit" class="btn btn-primary">Update Kegiatan</button>
-                        <a href="{{ route('activities.index') }}" class="btn btn-secondary">Batal</a>
+                        <a href="{{ route('admin.activities.index') }}" class="btn btn-secondary">Batal</a>
                     </div>
                 </form>
             </div>
