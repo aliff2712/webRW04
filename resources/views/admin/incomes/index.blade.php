@@ -55,7 +55,7 @@
         @else
             <div class="text-center py-5 text-muted">
                 <p>Belum ada data pemasukan.</p>
-                <a href="{{ route('incomes.create') }}" class="btn btn-success">Tambah Pemasukan Pertama</a>
+                <a href="{{ route('admin.incomes.create') }}" class="btn btn-success">Tambah Pemasukan Pertama</a>
             </div>
         @endif
     </div>

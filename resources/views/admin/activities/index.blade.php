@@ -66,7 +66,7 @@
         @else
             <div class="text-center py-5 text-muted">
                 <p>Belum ada kegiatan.</p>
-                <a href="{{ route('activities.create') }}" class="btn btn-primary">Tambah Kegiatan Pertama</a>
+                <a href="{{ route('admin.activities.create') }}" class="btn btn-primary">Tambah Kegiatan Pertama</a>
             </div>
         @endif
     </div>

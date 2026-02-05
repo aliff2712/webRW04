@@ -7,7 +7,10 @@
 <div class="hero-section">
     <div class="container text-center">
         <h1 class="display-4 fw-bold mb-3">Selamat Datang di Website RW 04</h1>
-        <p class="lead mb-4">Transparansi Keuangan & Kegiatan untuk Warga</p>
+        <p class="lead mb-4">Transparansi Keuangan & Kegiatan</p>
+        <marquee behavior="scroll" direction="left" scrollamount="5" class="mb-4">
+            <strong>Dari warga, Oleh Warga, Untuk Warga</strong>
+        </marquee>
         <div class="d-flex gap-3 justify-content-center">
             <a href="{{ route('public.activities') }}" class="btn btn-light btn-lg">Lihat Kegiatan</a>
             <a href="{{ route('public.financial-report') }}" class="btn btn-outline-light btn-lg">Laporan Keuangan</a>

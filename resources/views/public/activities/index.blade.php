@@ -1,7 +1,6 @@
 @extends('layouts.public')
 
 @section('title', 'Daftar Kegiatan')
-
 @section('content')
 <div class="container my-5">
     <h1 class="mb-4">Semua Kegiatan RW 04</h1>

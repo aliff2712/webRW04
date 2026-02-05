@@ -8,9 +8,12 @@
                     <div class="mx-auto w-32 h-32 bg-gradient-to-br from-gray-100 to-gray-200 rounded-2xl flex items-center justify-center mb-6">
                         <img src="{{ asset('images/logo.png') }}" alt="DHS Logo" class="w-28 h-28 object-contain">
                     </div>
-                    <h2 class="text-3xl font-bold text-gray-900">
-                        Welcome Back!
+                      <h2 class="text-4xl font-bold text-gray-900 mb-5">
+                        Wilujeung sumping
                     </h2>
+                    <p class="text-gray-600">
+                        Mangga asupkeun email sareng kecap konci anjeun pikeun ngakses sistem.
+                    </p>
                 </div>
 
                 <!-- Session Status -->
@@ -64,13 +67,9 @@
                                    class="h-4 w-4 text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded">
                             <span class="ml-2 text-sm text-gray-600">Remember me</span>
                         </label>
-
-                        @if (Route::has('password.request'))
-                            <a href="{{ route('password.request') }}" class="text-sm font-medium text-indigo-600 hover:text-indigo-700 transition-colors">
-                                Forgot password?
-                            </a>
-                        @endif
                     </div>
+                   
+                    
 
                     <!-- Submit Button -->
                     <div class="pt-2">
@@ -82,6 +81,7 @@
                 </form>
 
                 <!-- Footer -->
+                
                 <div class="text-center pt-4">
                     <p class="text-sm text-gray-500">
                         © {{ date('Y') }} RW 04. All rights reserved.
