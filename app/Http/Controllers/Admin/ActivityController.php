@@ -37,7 +37,7 @@ class ActivityController extends Controller
 
         Activity::create($validated);
 
-        return redirect()->route('activities.index')
+        return redirect()->route('admin.activities.index')
             ->with('success', 'Kegiatan berhasil ditambahkan!');
     }
 
